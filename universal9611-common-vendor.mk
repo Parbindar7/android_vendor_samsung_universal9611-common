@@ -91,6 +91,7 @@ PRODUCT_PACKAGES += \
     libvkservice \
     libwrappergps \
     libwvaidl \
+    libswdap \
     libswspatializer \
     vendor.samsung.hardware.radio-V1-ndk \
     vendor.samsung.hardware.radio.bridge-V1-ndk \
